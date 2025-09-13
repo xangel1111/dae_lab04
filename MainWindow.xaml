@@ -1,0 +1,17 @@
+﻿<Window x:Class="WpfApp2.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp2"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="20">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button x:Name="btnProductos" Content="Listado de Productos" Width="200" Height="40" Click="btnProductos_Click"/>
+            <Button x:Name="btnCategorias" Content="Listado de Categorías" Width="200" Height="40" Click="btnCategorias_Click"/>
+            <Button x:Name="btnProveedores" Content="Listado de Proveedores" Width="200" Height="40" Click="btnProveedores_Click"/>
+            <Button x:Name="btnPedidos" Content="Detalles de Pedidos" Width="200" Height="40" Click="btnPedidos_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
